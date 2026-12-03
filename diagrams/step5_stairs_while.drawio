@@ -1,0 +1,68 @@
+<mxfile host="65bd71144e">
+    <diagram id="99J4RLmcacmZCwZtD3iZ" name="Page-1">
+        <mxGraphModel dx="560" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-9" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-1" style="edgeStyle=none;html=1;" target="HfDlO0cEmnSegSaonEMK-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;начало&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="156" x="320" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-10" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-2" style="edgeStyle=none;html=1;" target="HfDlO0cEmnSegSaonEMK-3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;ввод: целевой этаж(N)&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="179" x="308.5" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-11" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-3" style="edgeStyle=none;html=1;" target="HfDlO0cEmnSegSaonEMK-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-3" parent="1" style="whiteSpace=wrap;html=1;fontSize=19;fillColor=#d5e8d4;strokeColor=#82b366;" value="текущий этаж = 1" vertex="1">
+                    <mxGeometry height="60" width="170" x="317.5" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-12" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-4" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="HfDlO0cEmnSegSaonEMK-5">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="570" y="525"/>
+                            <mxPoint x="650" y="490"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-13" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-4" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="HfDlO0cEmnSegSaonEMK-7">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="398" y="740"/>
+                            <mxPoint x="655" y="740"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;текущий этаж &amp;lt; N?&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="90" width="179" x="308.5" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-14" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-5" style="edgeStyle=none;html=1;" target="HfDlO0cEmnSegSaonEMK-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-5" parent="1" style="whiteSpace=wrap;html=1;fontSize=16;fillColor=#d5e8d4;strokeColor=#82b366;" value="поднять на этаж выше" vertex="1">
+                    <mxGeometry height="60" width="170" x="570" y="540" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-16" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-6" style="edgeStyle=none;html=1;" target="HfDlO0cEmnSegSaonEMK-7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;текущий этаж = текущий эиаж +1&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="179" x="565.5" y="660" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-15" edge="1" parent="1" source="HfDlO0cEmnSegSaonEMK-7" style="edgeStyle=none;html=1;" target="HfDlO0cEmnSegSaonEMK-8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-7" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;вы на целевом этаже!&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="179" x="565.5" y="780" as="geometry"/>
+                </mxCell>
+                <mxCell id="HfDlO0cEmnSegSaonEMK-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;конец&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="80" width="156" x="577" y="910" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

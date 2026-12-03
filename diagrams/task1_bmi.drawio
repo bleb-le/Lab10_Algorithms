@@ -1,0 +1,88 @@
+<mxfile host="65bd71144e">
+    <diagram id="2L2Q_0k_PTKsKlUUzVYg" name="Page-1">
+        <mxGraphModel dx="1006" dy="1014" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-15" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-2" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-3" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="начало" vertex="1">
+                    <mxGeometry height="80" width="180" x="180" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-14" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-3" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-5" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-3" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&#xa;ввод: weight, height&#xa;&#xa;" vertex="1">
+                    <mxGeometry height="70" width="180" x="180" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="bmi = weight/Math.Pow(height, 2)" vertex="1">
+                    <mxGeometry height="70" width="180" x="180" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-16" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-5" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-20" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-5" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aBVGM9P2AzPrfa44AvUL-11">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="bmi&amp;lt;18,5?" vertex="1">
+                    <mxGeometry height="80" width="180" x="180" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-17" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-6" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-21" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-6" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="aBVGM9P2AzPrfa44AvUL-10">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="bmi&amp;lt;25?" vertex="1">
+                    <mxGeometry height="80" width="180" x="180" y="450" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-18" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-7" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-22" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-7" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="bmi&amp;lt;30?" vertex="1">
+                    <mxGeometry height="80" width="180" x="180" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-19" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-8" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aBVGM9P2AzPrfa44AvUL-12">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="440" y="740"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-8" parent="1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="category = &quot;ожирение..&quot;" vertex="1">
+                    <mxGeometry height="70" width="180" x="180" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-23" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-9" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aBVGM9P2AzPrfa44AvUL-12">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="630" y="730"/>
+                            <mxPoint x="440" y="730"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-9" parent="1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="category=&quot;избыточный вес&quot;" vertex="1">
+                    <mxGeometry height="70" width="180" x="540" y="565" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-10" parent="1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="category=&quot;нормальный вес&quot;" vertex="1">
+                    <mxGeometry height="70" width="180" x="540" y="455" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-11" parent="1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="category =&quot;недостаточный вес&quot;" vertex="1">
+                    <mxGeometry height="70" width="180" x="540" y="345" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-24" edge="1" parent="1" source="aBVGM9P2AzPrfa44AvUL-12" style="edgeStyle=none;html=1;" target="aBVGM9P2AzPrfa44AvUL-13" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-12" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#f8cecc;strokeColor=#b85450;" value="вывод: ваш имт и категория" vertex="1">
+                    <mxGeometry height="70" width="180" x="350" y="840" as="geometry"/>
+                </mxCell>
+                <mxCell id="aBVGM9P2AzPrfa44AvUL-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="конец" vertex="1">
+                    <mxGeometry height="80" width="180" x="340" y="970" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
