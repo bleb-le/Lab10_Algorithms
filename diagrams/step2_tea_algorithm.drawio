@@ -1,0 +1,55 @@
+<mxfile host="65bd71144e">
+    <diagram id="Fhnl431jpSGagx4dxBWc" name="Page-1">
+        <mxGraphModel dx="224" dy="669" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-6" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-1" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="начало" vertex="1">
+                    <mxGeometry height="70" width="110" x="260" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-8" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-2" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="взять чайник" vertex="1">
+                    <mxGeometry height="60" width="120" x="255" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-10" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-7" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-9" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="налить воду" vertex="1">
+                    <mxGeometry height="60" width="120" x="255" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-12" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-9" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-11" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="поставить на плиту" vertex="1">
+                    <mxGeometry height="60" width="120" x="255" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-18" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-11" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-13" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="включить плиту" vertex="1">
+                    <mxGeometry height="60" width="120" x="255" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-17" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-13" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="дождаться закипания" vertex="1">
+                    <mxGeometry height="60" width="120" x="255" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-16" edge="1" parent="1" source="Ff-ViPRNg_t9vsKykCY0-14" style="edgeStyle=none;html=1;" target="Ff-ViPRNg_t9vsKykCY0-15" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="налить в чашку" vertex="1">
+                    <mxGeometry height="60" width="120" x="255" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="Ff-ViPRNg_t9vsKykCY0-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d0cee2;strokeColor=#56517e;" value="конец..(а выпить чай??)" vertex="1">
+                    <mxGeometry height="80" width="120" x="255" y="710" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
